@@ -380,10 +380,6 @@ def handle_requests():
         status = 1 if like_given != 0 else 2
 
         return jsonify({
-                                                 “ray.py”,
-                                      “telegram ;@FLG_Y”,   
-                                             “XxMAHDI,py”,
-                                      “telegram ;@xxmahdipy”,    
             "LikesGivenByAPI": like_given,
             "LikesafterCommand": after_like,
             "LikesbeforeCommand": before_like,
